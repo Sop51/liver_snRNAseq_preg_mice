@@ -6,8 +6,6 @@ This repository contains quality control, integration, differential expression, 
 
 ---
 
-## Repository Structure
-
 ### Notebooks
 
 - **`cellBendedAnalysis.ipynb`**  
